@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>開運オロチ | 幸運を握りしめ、新たな創作の縁を結ぶ</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+
+        :root {
+            --primary-color: #28a745;
+            --secondary-color: #218838;
+            --accent-color: #f5af19;
+            --text-color: #333;
+            --bg-color: #fdfdfd;
+            --header-bg-start: #004d40;
+            --header-bg-end: #4caf50;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, var(--header-bg-start), var(--header-bg-end));
+            border-bottom-left-radius: 50% 20%;
+            border-bottom-right-radius: 50% 20%;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header .catch-copy {
+            font-size: 1.2rem;
+            margin: 30px 0;
+            font-weight: 700;
+        }
+        
+        header .visual-idea {
+            font-size: 0.9rem;
+            max-width: 600px;
+            margin: 20px auto;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            margin-top: 40px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            margin: 10px;
+            transition: transform 0.3s, background-color 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            background-color: #ffc107;
+        }
+        
+        .cta-button.secondary {
+            background-color: transparent;
+            border: 2px solid var(--accent-color);
+        }
+        
+        .cta-button.secondary:hover {
+            background-color: var(--accent-color);
+        }
+
+        main {
+            padding: 40px 0;
+        }
+
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+        }
+
+        p, ul, blockquote {
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            background: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%2328a745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>') no-repeat left center;
+            padding-left: 35px;
+            margin-bottom: 15px;
+        }
+
+        blockquote {
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 20px;
+            margin-left: 0;
+            font-style: italic;
+            color: #555;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        
+        .hashtag {
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        
+        .keyword-list {
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+
+        .x-embed-placeholder {
+            background-color: #e9f7ef;
+            border: 2px dashed #28a745;
+            padding: 40px;
+            text-align: center;
+            color: #28a745;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        
+        footer h2 {
+            color: white;
+        }
+        
+        footer h2::after {
+            background: var(--accent-color);
+        }
+        
+        footer .cta-button {
+             background-color: var(--accent-color);
+        }
+        
+        footer .cta-button:hover {
+            background-color: #ffc107;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>開運オロチ</h1>
+            <img src="Orochi-01-min.png" alt="開運オロチ メインビジュアル" style="max-width: 88px; margin: 20px auto; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+            <p class="catch-copy">握手で開運、創作で繋がる。CNPから生まれた「開運オロチ」が、あなたの毎日を幸運で彩る。</p>
+            <div class="cta-buttons">
+                <a href="https://x.com/Borax601" class="cta-button">Xで毎日の開運アートをチェック</a>
+                <a href="https://financie.jp/?gad_source=1&gad_campaignid=2047718283&gbraid=0AAAAACt-X6xyLCPJiCA5kQ8HPeSrbUGkX&gclid=Cj0KCQjwss3DBhC3ARIsALdgYxP16-BzDTzsK7ibHb9-r94-WI2qXkyKo9I3fD-Mxd6XPRcO0dpr9WgaArK7EALw_wcB" class="cta-button secondary">FiNANCiEで限定特典を見る</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="container">
+                <h2>What is OROCHI of Fortune？</h2>
+                <p>「開運オロチ」は、人気NFTコレクション「CNP（CryptoNinja Partners）」の公式キャラクターから生まれた、まったく新しい開運×創作プラットフォームです。</p>
+                <p>単なるアートプロジェクトではありません。FiNANCiEのトークンエコノミーと連携し、ファンやクリエイターが一体となってプロジェクトを育てていく、次世代のコミュニティ体験を提供します。</p>
+                <p>あなたの毎日を応援する「お守り」として、そして新たな「創作の縁」を結ぶきっかけとして、「開運オロチ」はあなたと共に成長していきます。</p>
+            </div>
+        </section>
+
+        <section id="contents">
+            <div class="container">
+                <h2>Amulet for You, Everyday</h2>
+                <h3>毎日を彩る、4つの開運アート</h3>
+                <p>X（旧Twitter）では、ハッシュタグ <span class="hashtag">#開運オロチ</span> と共に、毎日あなたに幸運を届けるアートを投稿しています。</p>
+                <ul>
+                    <li><strong>手描きイラスト:</strong> 温かみのある線で描かれる、心温まるオロチ。</li>
+                    <li><strong>AIイラスト:</strong> 最新技術で生み出される、神秘的で美しいオロチ。</li>
+                    <li><strong>合成アート:</strong> 現実と空想が融合した、ユニークな世界のオロチ。</li>
+                    <li><strong>動画作品:</strong> ストーリーが動き出す、魅力的なアニメーションのオロチ。</li>
+                </ul>
+                <div class="x-embed-placeholder">
+                    <p>ここにXの埋め込みウィジェットを配置し、<br>実際の投稿グリッドを表示するデザインを想定</p>
+                </div>
+                <blockquote>今すぐ <span class="hashtag">#開運オロチ</span> をフォローして、幸運のインスピレーションを受け取ろう！</blockquote>
+            </div>
+        </section>
+
+        <section id="concept">
+            <div class="container">
+                <h2>Worldview & Keywords</h2>
+                <h3>縁を結び、幸運を宿す。神秘とポップの融合。</h3>
+                <p>「開運オロチ」の世界は、古来からの言い伝えと現代的なポップカルチャーが融合した、ユニークな世界観で描かれています。</p>
+                <p><strong>キーワード:</strong> <span class="keyword-list">`縁結び` `神秘` `陰陽` `鳥居` `氷` `蛇` `∞`</span></p>
+                <p>これらの要素が、クールで可愛いオロチのデザインに落とし込まれ、見る人すべてにポジティブなエネルギーを与えます。</p>
+                <ul>
+                    <li><strong>Fortune in every handshake:</strong> 「握手」は縁結びの象徴。オロチとの握手は、新たなチャンスや幸運な出会いを引き寄せます。</li>
+                    <li><strong>OROCHILL:</strong> 氷のようにクールでありながら、心安らぐ「チル」な時間も大切に。静と動、陰と陽のバランスが、あなたの心を整えます。</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="financie">
+            <div class="container">
+                <h2>Connect Deeper with OROCHI Token</h2>
+                <h3>「開運オロチトークン」で、もっと深く繋がる。</h3>
+                <p>FiNANCiEで発行している「開運オロチトークン」を保有することで、あなたは単なるファンではなく、プロジェクトを共に創るパートナーになります。</p>
+                <p><strong>トークンホルダー特典:</strong></p>
+                <ul>
+                    <li><strong>限定壁紙:</strong> スマホやPCをパワースポットに変える、特別なアート。</li>
+                    <li><strong>月ごとの開運メッセージ:</strong> オロチから届く、あなただけの運勢アドバイス。</li>
+                    <li><strong>運試し企画:</strong> トークンで参加できる、ワクワクのプレゼント企画。</li>
+                    <li><strong>企画投票権:</strong> 次のアートテーマやグッズ開発など、プロジェクトの未来を決める一票。</li>
+                </ul>
+                <blockquote><a href="https://financie.jp/?gad_source=1&gad_campaignid=2047718283&gbraid=0AAAAACt-X6xyLCPJiCA5kQ8HPeSrbUGkX&gclid=Cj0KCQjwss3DBhC3ARIsALdgYxP16-BzDTzsK7ibHb9-r94-WI2qXkyKo9I3fD-Mxd6XPRcO0dpr9WgaArK7EALw_wcB" class="cta-button">今すぐFiNANCiEでトークンをチェックして、特別な開運体験を手に入れる</a></blockquote>
+            </div>
+        </section>
+
+        <section id="design">
+            <div class="container">
+                <h2>Design Concept</h2>
+                <h3>神秘と親しみが共存する、開運のデザイン。</h3>
+                <p>このLPは、「開運オロチ」の世界観を直感的に感じてもらえるように設計されています。</p>
+                <ul>
+                    <li><strong>カラー:</strong> 夜明けや夕暮れのような神秘的なグラデーションを基調に、幸運を象徴するゴールドや虹色をアクセントに使用。</li>
+                    <li><strong>構図:</strong> 縁起の良い「∞」や「円」のモチーフを随所に取り入れ、エネルギーの循環と繋がりを表現。</li>
+                    <li><strong>フォント:</strong> 親しみやすく、少し丸みを帯びたモダンなフォントを採用し、スピリチュアルなテーマをポップで身近なものに感じさせる工夫をしています。</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="creator">
+            <div class="container">
+                <h2>About Me</h2>
+                <h3>Takashi Yamaguchi（やまぐちたかし）</h3>
+                <p>Webデザイナー、イラストレーター、そしてAIクリエイター。CNPコミュニティの一員として、Web3時代の新しい創作活動に情熱を注いでいます。</p>
+                <p>長年のWeb制作経験と、AIという新たなテクノロジーを掛け合わせ、「開運オロチ」というプロジェクトを通じて、世界中の人々に幸運と創作の楽しさを届けたいと本気で考えています。このプロジェクトは、私一人では決して実現できません。ぜひ、あなたの力を貸してください。</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <h2>Join the Circle of Fortune</h2>
+            <p>あなたのアクションが、次の幸運を創り出す。</p>
+            <p>このページを訪れたあなたも、すでに「開運の輪」の一部です。<br>
+            あなたの「いいね」や「RT」、そして <span class="hashtag">#開運オロチ</span> を付けたシェアが、オロチの力を増幅させ、さらに多くの人へ幸運を届けます。そのポジティブなエネルギーは、巡り巡って必ずあなた自身にも返ってくるでしょう。</p>
+            <p>さあ、一緒に幸運の循環を創り出しませんか？</p>
+            <div class="cta-buttons">
+                <a href="https://x.com/Borax601" class="cta-button">Xで #開運オロチ を応援する</a>
+                <a href="https://financie.jp/?gad_source=1&gad_campaignid=2047718283&gbraid=0AAAAACt-X6xyLCPJiCA5kQ8HPeSrbUGkX&gclid=Cj0KCQjwss3DBhC3ARIsALdgYxP16-BzDTzsK7ibHb9-r94-WI2qXkyKo9I3fD-Mxd6XPRcO0dpr9WgaArK7EALw_wcB" class="cta-button secondary">FiNANCiEでプロジェクトに参加する</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
